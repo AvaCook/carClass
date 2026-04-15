@@ -14,5 +14,6 @@ public class TDHybrid {
         Prius2.changeMiles(38000);
         Prius2.changePercentCharged(80);
         System.out.println( Prius2.getMiles() + " " + Prius2.getColor() + " " + Prius2.getPercentCharged() );
+        
     }
 }
